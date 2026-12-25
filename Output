@@ -1,0 +1,7 @@
+            OUTPUT
+    streamlit run app.py
+
+Your browser should open the application.
+Note: This model only predicts positive or negative sentiment.
+Its confidence score is model confidence, not a guarantee of correctness.
+
